@@ -12,3 +12,8 @@ Privacy policy for LF Bros parking heater app
 | Deutsch (de) | https://lfbros.github.io/privacy-policy/de/ |
 | 日本語 (ja) | https://lfbros.github.io/privacy-policy/ja/ |
 | Українська (uk) | https://lfbros.github.io/privacy-policy/uk/ |
+| Français (fr) | https://lfbros.github.io/privacy-policy/fr/ |
+| Español (es) | https://lfbros.github.io/privacy-policy/es/ |
+| 한국어 (ko) | https://lfbros.github.io/privacy-policy/ko/ |
+| Türkçe (tr) | https://lfbros.github.io/privacy-policy/tr/ |
+| العربية (ar) | https://lfbros.github.io/privacy-policy/ar/ |
